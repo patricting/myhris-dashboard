@@ -1,7 +1,8 @@
 {
   "schemaVersion": "HRIS_PUBLIC_SUMMARY_V4_7_4",
-  "updatedAt": "2026/12/08 12:12",
-  "updated": "2026/12/08",
+  "publisherVersion": "4.7.5",
+  "updatedAt": "2026/12/17 10:42",
+  "updated": "2026/12/17",
   "managementAsOf": "2026/12/08",
   "project": {
     "phase": "跨系統規格確認／三方工期整合",
@@ -21,13 +22,13 @@
     "scopeProgressDenominator": 322,
     "scopeProgressPct": 41,
     "dueDoneCount": 131,
-    "dueTotalCount": 276,
+    "dueTotalCount": 279,
     "dueToDatePct": 47,
-    "activeTasks": 21,
-    "overdueTasks": 145,
-    "due7Tasks": 1,
-    "due14Tasks": 10,
-    "due30Tasks": 32,
+    "activeTasks": 22,
+    "overdueTasks": 146,
+    "due7Tasks": 10,
+    "due14Tasks": 29,
+    "due30Tasks": 33,
     "criticalGatesDone": 12,
     "criticalGatesDue": 15
   },
@@ -77,7 +78,7 @@
       "total": 25,
       "done": 9,
       "overdue": 13,
-      "active": 4,
+      "active": 5,
       "pct": 36
     },
     {
@@ -124,7 +125,7 @@
       "name": "教育訓練",
       "total": 8,
       "done": 0,
-      "overdue": 5,
+      "overdue": 6,
       "active": 0,
       "pct": 0
     },
@@ -223,26 +224,101 @@
   },
   "payments": [
     {
+      "code": "A",
       "label": "專案啟動",
+      "attachment": "附件三",
       "pct": 20,
-      "status": "表列條件可核對"
+      "trigger": "專案開工與合約文件完成",
+      "evidence": [
+        {
+          "label": "專案開工完成",
+          "state": "done"
+        },
+        {
+          "label": "合約簽署完成",
+          "state": "done"
+        }
+      ],
+      "evidenceDone": 2,
+      "evidenceTotal": 2,
+      "status": "condition_met"
     },
     {
+      "code": "B",
       "label": "系統安裝",
+      "attachment": "附件四",
       "pct": 20,
-      "status": "待交付文件確認"
+      "trigger": "IT環境、授權申請與系統安裝交付完成",
+      "evidence": [
+        {
+          "label": "IT環境就緒",
+          "state": "done"
+        },
+        {
+          "label": "License申請完成",
+          "state": "done"
+        },
+        {
+          "label": "逐鹿系統安裝交付確認",
+          "state": "verify"
+        }
+      ],
+      "evidenceDone": 2,
+      "evidenceTotal": 3,
+      "status": "verify"
     },
     {
+      "code": "C",
       "label": "需求定案",
+      "attachment": "附件八",
       "pct": 40,
-      "status": "第一輪盤點不等同完整客製定案"
+      "trigger": "基礎訪談與必要客製規格定案",
+      "evidence": [
+        {
+          "label": "基礎訪談定案",
+          "state": "done"
+        },
+        {
+          "label": "必要客製規格正式定案（非第一輪盤點）",
+          "state": "verify"
+        }
+      ],
+      "evidenceDone": 1,
+      "evidenceTotal": 2,
+      "status": "verify"
     },
     {
+      "code": "D",
       "label": "系統驗收",
+      "attachment": "附件五",
       "pct": 20,
-      "status": "待整合、平測及上線驗收"
+      "trigger": "整合測試、正式平測與正式上線完成",
+      "evidence": [
+        {
+          "label": "整合測試完成",
+          "state": "verify"
+        },
+        {
+          "label": "正式平測完成（非啟動）",
+          "state": "verify"
+        },
+        {
+          "label": "正式上線完成",
+          "state": "pending"
+        }
+      ],
+      "evidenceDone": 0,
+      "evidenceTotal": 3,
+      "status": "verify"
     }
   ],
+  "commercial": {
+    "conditionMetPct": 20,
+    "conditionMetCount": 1,
+    "installments": 4,
+    "actualPaidPct": null,
+    "truthNote": "表列付款條件檢核，不代表財務付款或正式驗收；待查項須依正式文件確認。"
+  },
   "focus": [
     "系統權責及作業流程",
     "組織、職務職位及資料建置",
