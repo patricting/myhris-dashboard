@@ -1,8 +1,8 @@
 {
   "schemaVersion": "HRIS_PUBLIC_SUMMARY_V4_7_4",
   "publisherVersion": "4.7.5",
-  "updatedAt": "2026/12/25 19:05",
-  "updated": "2026/12/25",
+  "updatedAt": "2026/12/26 19:05",
+  "updated": "2026/12/26",
   "managementAsOf": "2026/12/08",
   "project": {
     "phase": "跨系統規格確認／三方工期整合",
@@ -28,7 +28,7 @@
     "overdueTasks": 156,
     "due7Tasks": 20,
     "due14Tasks": 21,
-    "due30Tasks": 23,
+    "due30Tasks": 24,
     "criticalGatesDone": 12,
     "criticalGatesDue": 16
   },
