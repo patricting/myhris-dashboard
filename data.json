@@ -1,8 +1,8 @@
 {
   "schemaVersion": "HRIS_PUBLIC_SUMMARY_V4_7_4",
   "publisherVersion": "4.7.5",
-  "updatedAt": "2026/12/31 19:05",
-  "updated": "2026/12/31",
+  "updatedAt": "2027/01/01 19:06",
+  "updated": "2027/01/01",
   "managementAsOf": "2026/12/08",
   "project": {
     "phase": "跨系統規格確認／三方工期整合",
@@ -22,15 +22,15 @@
     "scopeProgressDenominator": 322,
     "scopeProgressPct": 41,
     "dueDoneCount": 131,
-    "dueTotalCount": 306,
+    "dueTotalCount": 307,
     "dueToDatePct": 43,
     "activeTasks": 22,
-    "overdueTasks": 156,
-    "due7Tasks": 21,
-    "due14Tasks": 21,
-    "due30Tasks": 25,
+    "overdueTasks": 175,
+    "due7Tasks": 2,
+    "due14Tasks": 4,
+    "due30Tasks": 6,
     "criticalGatesDone": 12,
-    "criticalGatesDue": 16
+    "criticalGatesDue": 17
   },
   "workstreams": [
     {
@@ -45,7 +45,7 @@
       "name": "人事",
       "total": 36,
       "done": 17,
-      "overdue": 15,
+      "overdue": 19,
       "active": 3,
       "pct": 47
     },
@@ -53,7 +53,7 @@
       "name": "考勤",
       "total": 67,
       "done": 39,
-      "overdue": 21,
+      "overdue": 24,
       "active": 3,
       "pct": 58
     },
@@ -61,7 +61,7 @@
       "name": "保險",
       "total": 32,
       "done": 20,
-      "overdue": 11,
+      "overdue": 12,
       "active": 1,
       "pct": 63
     },
@@ -69,7 +69,7 @@
       "name": "薪酬",
       "total": 39,
       "done": 14,
-      "overdue": 22,
+      "overdue": 23,
       "active": 0,
       "pct": 36
     },
@@ -77,7 +77,7 @@
       "name": "組織職位",
       "total": 25,
       "done": 9,
-      "overdue": 13,
+      "overdue": 16,
       "active": 5,
       "pct": 36
     },
@@ -85,7 +85,7 @@
       "name": "職位",
       "total": 20,
       "done": 3,
-      "overdue": 14,
+      "overdue": 17,
       "active": 4,
       "pct": 15
     },
@@ -93,7 +93,7 @@
       "name": "跨模組",
       "total": 29,
       "done": 11,
-      "overdue": 16,
+      "overdue": 18,
       "active": 3,
       "pct": 38
     },
@@ -101,7 +101,7 @@
       "name": "IT／介接",
       "total": 22,
       "done": 10,
-      "overdue": 10,
+      "overdue": 12,
       "active": 2,
       "pct": 45
     },
